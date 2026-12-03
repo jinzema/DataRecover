@@ -1,0 +1,56 @@
+DataRecover Proprietary Freeware License
+Copyright (c) 2026 Frank Ma (马金泽). All rights reserved.
+
+This software ("DataRecover") is proprietary freeware and is NOT open-source software.
+
+1. Grant of License
+   You are granted a non-exclusive, non-transferable, revocable license to download,
+   install, and use the official binary distribution of DataRecover free of charge.
+
+2. Restrictions
+   You may NOT:
+   - Reverse engineer, decompile, disassemble, or attempt to derive source code from
+     the software;
+   - Modify, tamper with, or create derivative works based on the software;
+   - Redistribute modified binaries, sell, rent, lease, or sublicense the software
+     without prior written permission from the author.
+
+3. Official Distribution
+   The sole official distribution channel is:
+   https://github.com/jinzema/DataRecover
+
+4. Disclaimer of Warranty & Limitation of Liability
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE, DATA RECOVERY SUCCESS, AND NONINFRINGEMENT.
+
+   IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY,
+   WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN
+   CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE, INCLUDING
+   ANY LOSS OF DATA, FILE CORRUPTION, OR SYSTEM DAMAGE.
+
+-------------------------------------------------------------------------------
+
+DataRecover 专有免费软件许可协议与免责声明
+版权所有 (c) 2026 马金泽（Frank Ma）。保留所有权利。
+
+本软件（DataRecover）为闭源免费软件，并非开源软件。
+
+一、使用许可
+您可免费下载、安装并使用从官方渠道获取的 DataRecover 二进制安装包，无需注册账号，
+且无恢复数据额度限制。
+
+二、限制条款
+未经作者事先书面授权，您不得：
+- 对本软件进行反向工程、反编译、反汇编或试图提取源代码；
+- 修改、篡改本软件或制作衍生版本；
+- 出售、出租、转许可本软件，或未经授权进行二次打包与再分发。
+
+三、唯一官方渠道
+https://github.com/jinzema/DataRecover
+
+四、免责声明
+本软件按“现状”（AS IS）提供，不附带任何明示或暗示的担保。数据恢复结果受磁盘写入
+覆盖、SSD TRIM 及硬件状态等因素影响，作者不保证文件能够成功或完整恢复。在法律允许
+的最大范围内，因使用或无法使用本软件造成的任何直接或间接损失（包括但不限于数据丢失、
+文件损坏或系统异常），作者均不承担赔偿责任。使用本软件即表示您同意自行承担全部风险。
